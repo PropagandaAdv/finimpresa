@@ -4,7 +4,7 @@ Sito: https://finimpresa.propagandaadv.com/ (verificato con `wp_get_site_info`: 
 
 ## Da sapere subito
 - **Backup completo non possibile** (SiteVault non attivo). Copie di sicurezza in bozza: Accesso al credito ID 251, Contatti ID 253, Footer ID 255; ogni modifica ha un annullamento valido 72 ore. Fai uno snapshot dall'hosting.
-- **I 3 PDF non sono ancora in libreria**: gli strumenti non permettono di caricare file di quel peso. Le pagine sono già collegate. Basta caricare nella Libreria multimediale, **nel mese di dicembre 2026**, i 3 file della cartella `deliverable/pdf-da-caricare/` **senza rinominarli**: gli indirizzi sono già impostati (`/wp-content/uploads/2026/12/<nome-file>.pdf`). Oggi i 3 pulsanti «Scarica PDF» danno 404.
+- **PDF caricati dal cliente il 03/12/2026** in libreria con i nomi `FINIMPRESA-foglio-infomativo.pdf`, `FINIMPRESA-contratto-mediazione.pdf`, `FINIMPRESA-privacy.pdf` (gli strumenti non permettevano di caricare file di quel peso). I pulsanti «Scarica PDF» di Trasparenza puntano a questi file; verificati: 200, `application/pdf`, contenuto identico agli originali (hash). Titolo e descrizione in libreria da compilare.
 - **Yoast non è installato**: title e meta description non impostabili (ho compilato l'estratto delle pagine); esclusione dei PDF dalla sitemap non applicabile.
 
 ## 1. Ricognizione
@@ -20,7 +20,7 @@ Dettaglio in `assets/finimpresa/trasparenza/ricognizione.md`. In sintesi, il sit
 Collegamenti: footer (riga sotto il copyright: Trasparenza, Reclami); Accesso al credito (blocco «Trasparenza e documentazione» in fondo); Contatti (link «Come presentare un reclamo» sotto la sede legale). Nessuna voce nel menu principale.
 - **Footer**: i link sono in una riga sotto il copyright (vicino ai social), non accanto a Privacy e Cookie: gli elementi del footer non si possono modificare da qui. Il link **Whistleblowing è presente come commento HTML**, da attivare quando la pagina sarà pubblicata (altrimenti sarebbe un 404). Per spostarli accanto a Privacy e Cookie serve l'editor.
 - **Bollino OAM**: segnaposto nascosto in Trasparenza e nel footer (commento HTML con le istruzioni).
-- **Documenti** (da caricare): `finimpresa-foglio-informativo-rev16-2026-11-27.pdf` (211 KB), `finimpresa-contratto-mediazione-creditizia-rev16-2026-11-27.pdf` (604 KB), `finimpresa-informativa-privacy-clienti-rev16-2026-11-27.pdf` (558 KB). Contenuto invariato, solo rinominati. Titolo/descrizione da compilare in libreria.
+- **Documenti**: `/wp-content/uploads/2026/12/FINIMPRESA-foglio-infomativo.pdf` (211 KB), `.../FINIMPRESA-contratto-mediazione.pdf` (604 KB), `.../FINIMPRESA-privacy.pdf` (558 KB). Contenuto invariato. Non rinominati come da prompt (nomi scelti dal cliente al caricamento; il refuso «infomativo» è nel nome del file originale).
 
 ## 3. Testi di raccordo scritti da me (da approvare)
 - Trasparenza, intro: «In questa pagina trovi la documentazione che Finimpresa mette a disposizione dei clienti, i riferimenti per consultare i tassi soglia e le informazioni su reclami e controversie.»
